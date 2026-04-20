@@ -1,0 +1,8 @@
+:root {
+  --primary: #00c6a7;
+  --secondary: #ff6b6b;
+  --gradient: linear-gradient(90deg, #00c6a7, #ff6b6b);
+  --text-dark: #222;
+  --text-light: #666;
+  --radius: 12px;
+}

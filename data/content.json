@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "headline": "Restaurant technology provider",
+    "highlight": "technology provider",
+    "subheadline": "Empowering restaurants with smart digital solutions.",
+    "cta": "Get Started"
+  },
+  "features": {
+    "title": "Solutions to grow your business",
+    "highlight": "grow your business",
+    "subtitle": "Powerful tools to manage your restaurant efficiently",
+    "products": [
+      { "title": "Point of Sale", "image": "assets/image/pos.png" },
+      { "title": "Self-service", "image": "assets/image/self.png" },
+      { "title": "Kitchen Management", "image": "assets/image/kitchen.png" }
+    ]
+  }
+}

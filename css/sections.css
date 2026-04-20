@@ -1,0 +1,54 @@
+.hero {
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 64px;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #00c6a7, #ff6b6b);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.shape-circle {
+  width: 90px;
+  height: 90px;
+  background: rgb(83, 213, 213);
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+  left: 9%;
+}
+
+.shape-rect {
+  width: 140px;
+  height: 90px;
+  background: coral;
+  position: absolute;
+  right: 12%;
+  top: 250px;
+}
+
+.features {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.features p {
+  font-size: 24px;
+}
